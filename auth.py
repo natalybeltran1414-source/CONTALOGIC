@@ -794,3 +794,5 @@ class PasswordRecoveryWindow:
             messagebox.showerror("Error", f"Error al actualizar contraseña: {str(e)}")
         finally:
             conn.close()
+
+            
